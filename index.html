@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101113">
+<title>DMOS_Toolbox · DMosTavern</title>
+<meta name="description" content="DMOS_Toolbox: handy programs and utilities from DMosTavern that aren't games.">
+<link rel="canonical" href="https://dmostavern.com/toolbox/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23101113'/%3E%3Cpath d='M7 12h18v12H7z M12 12V8h8v4' fill='none' stroke='%23e0b777' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--bg:#101113;--text:#f3ede2;--muted:#c4beb4;--gold:#e0b777;--line:#343331;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 15% 20%,#6c41121c,transparent 50%),radial-gradient(ellipse at 90% 70%,#44546b16,transparent 45%),var(--bg);color:var(--text);line-height:1.55}
+a{color:inherit}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:#101113;padding:10px 14px;border-radius:8px;z-index:5}
+.skip:focus{left:8px}
+.wrap{width:min(1080px,calc(100% - 48px));margin:0 auto}
+.header{min-height:88px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line)}
+.brand{display:flex;flex-direction:column;text-decoration:none;font-weight:700;letter-spacing:.04em;min-height:44px;justify-content:center}
+.brand small{font-size:.7rem;letter-spacing:.2em;color:var(--gold);font-weight:600}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:var(--gold);text-decoration:none;font-weight:600}
+.back:hover{text-decoration:underline}
+main{padding:56px 0 72px}
+.eyebrow{margin:0 0 14px;color:var(--gold);letter-spacing:.2em;font-size:.78rem;font-weight:700;text-transform:uppercase}
+h1{margin:0 0 16px;font-size:clamp(2.2rem,7vw,4rem);line-height:1.05;font-family:Georgia,"Times New Roman",serif;font-weight:700}
+h1 em{color:var(--gold);font-style:italic}
+.intro{max-width:56ch;margin:0 0 40px;color:var(--muted);font-size:1.05rem}
+.tools{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
+.tool{display:flex;flex-direction:column;gap:12px;min-height:220px;padding:26px;border:1px solid #78512f;border-radius:14px;background:radial-gradient(ellipse at 95% 0,#b16c3235,transparent 63%),#17181b;text-decoration:none;transition:transform .15s,border-color .15s}
+a.tool:hover{transform:translateY(-3px);border-color:var(--gold)}
+a.tool:focus-visible,.back:focus-visible,.brand:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.tag{font-size:.74rem;letter-spacing:.16em;font-weight:700;color:var(--gold);text-transform:uppercase}
+.tool h2{margin:0;font-size:1.4rem;font-family:Georgia,serif}
+.tool p{margin:0;color:var(--muted);flex:1}
+.cta{font-weight:700;color:var(--gold)}
+.tool.empty{border-style:dashed;border-color:#4a4843;background:transparent}
+.tool.empty h2{color:var(--text)}
+.footer{border-top:1px solid var(--line);padding:26px 0;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;color:var(--muted);font-size:.92rem}
+.footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold)}
+@media(max-width:680px){.wrap{width:calc(100% - 36px)}main{padding:40px 0 56px}.tool{min-height:190px;padding:22px}}
+@media(prefers-reduced-motion:reduce){.tool{transition:none}a.tool:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#tools">Skip to tools</a>
+<div class="wrap">
+<header class="header">
+  <a class="brand" href="/toolbox/">DMOS_Toolbox<small>DMOSTAVERN</small></a>
+  <a class="back" href="/">&larr; Back to the portal</a>
+</header>
+<main>
+  <p class="eyebrow">Programs &amp; utilities</p>
+  <h1>The <em>Toolbox.</em></h1>
+  <p class="intro">Useful programs that aren't games, kept in one place and hosted right here. Open one, use it, and come back whenever you need it.</p>
+  <ul id="tools" class="tools" tabindex="-1">
+    <!-- TOOL: copy this <li> to add another program -->
+    <li><a class="tool" href="/tavern/atlas/">
+      <span class="tag">Map tool</span>
+      <h2>Raria Atlas</h2>
+      <p>An interactive map of Raria with realms, cities, routes and flashpoints. Search it, click around and explore.</p>
+      <span class="cta">Open the atlas &rarr;</span>
+    </a></li>
+    <li><a class="tool" href="/circuit-forge/">
+      <span class="tag">3D workshop</span>
+      <h2>Circuit Forge</h2>
+      <p>A 3D engineering workbench with 106 component templates, Concept and Logic modes, plus solar, wind, gears and pulleys.</p>
+      <span class="cta">Open Circuit Forge &rarr;</span>
+    </a></li>
+    <li><a class="tool" href="/toolbox/workflow-planner/">
+      <span class="tag">Planner</span>
+      <h2>Workflow Planner</h2>
+      <p>A guided, stage-by-stage planner that turns a vague process idea into a tagged workflow you can export as text or JSON.</p>
+      <span class="cta">Open Workflow Planner &rarr;</span>
+    </a></li>
+    <li><div class="tool empty">
+      <span class="tag">Next up</span>
+      <h2>Your next tool goes here</h2>
+      <p>Send me a program or page and I'll add it to the Toolbox with its own card and address.</p>
+    </div></li>
+  </ul>
+</main>
+<footer class="footer"><span>DMosTavern · Take a seat. Become a legend.</span><a href="/">Game portal</a></footer>
+</div>
+</body>
+</html>
